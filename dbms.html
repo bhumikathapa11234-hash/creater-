@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bhumika Thapa | Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f5f3ff;
+      color:#222;
+      line-height:1.6;
+    }
+
+    header{
+      background:#6d28d9;
+      color:white;
+      padding:20px 10%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      font-weight:bold;
+    }
+
+    .hero{
+      height:90vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      flex-direction:column;
+      padding:20px;
+    }
+
+    .hero h1{
+      font-size:60px;
+      color:#6d28d9;
+    }
+
+    .hero p{
+      font-size:20px;
+      margin:20px 0;
+      max-width:600px;
+    }
+
+    .btn{
+      background:#6d28d9;
+      color:white;
+      padding:12px 25px;
+      border:none;
+      border-radius:30px;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#4c1d95;
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    h2{
+      text-align:center;
+      margin-bottom:40px;
+      color:#6d28d9;
+      font-size:36px;
+    }
+
+    .about,
+    .contact{
+      text-align:center;
+      max-width:800px;
+      margin:auto;
+    }
+
+    .skills{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:20px;
+    }
+
+    .skill-box{
+      background:white;
+      padding:30px;
+      border-radius:15px;
+      text-align:center;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .skill-box:hover{
+      transform:translateY(-5px);
+    }
+
+    footer{
+      background:#6d28d9;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:50px;
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size:40px;
+      }
+
+      nav{
+        display:none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Bhumika</h1>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Hello, I'm Bhumika Thapa</h1>
+    <p>
+      A passionate BBA student interested in business,
+      creativity, leadership, and digital innovation.
+    </p>
+
+    <a href="#contact" class="btn">Contact Me</a>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+
+    <div class="about">
+      <p>
+        I am a BBA student from Christ University with an
+        interest in marketing, management, and technology.
+        I enjoy learning new skills and creating impactful projects.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills">
+
+      <div class="skill-box">
+        <h3>Leadership</h3>
+      </div>
+
+      <div class="skill-box">
+        <h3>Communication</h3>
+      </div>
+
+      <div class="skill-box">
+        <h3>Marketing</h3>
+      </div>
+
+      <div class="skill-box">
+        <h3>Web Design</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+
+    <div class="contact">
+      <p>Email: bhumika@example.com</p>
+      <p>LinkedIn: linkedin.com/in/bhumika</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Bhumika Thapa | Portfolio Website</p>
+  </footer>
+
+</body>
+</html>
